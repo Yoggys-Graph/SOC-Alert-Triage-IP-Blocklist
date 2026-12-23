@@ -36,9 +36,9 @@ I checked 221.181.185.159 in IP Hunter, a simulated IP reputation tool similar i
 
 ## Evidence
 
-![SIEM critical alerts and IP Hunter result for 221.181.185.159](screenshots/01-siem-alert-and-ip-hunter.png)
+![SIEM critical alerts and IP Hunter result for 221.181.185.159](assets/01-siem-alert-and-ip-hunter.png)
 
-![Firewall block list showing 221.181.185.159 blocked](screenshots/02-firewall-blocklist.png)
+![Firewall block list showing 221.181.185.159 blocked](assets/02-firewall-blocklist.png)
 
 ## Lessons Learned
 
