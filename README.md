@@ -50,19 +50,3 @@ I checked 221.181.185.159 in IP Hunter, a simulated IP reputation tool similar i
 ## Limitations
 
 This was a simulated lab environment. No production systems, real users, or real firewall rules were involved.
-
-
-
-
-
-
-## 🖼️ Project Preview
-
-### 🔹 SIEM Dashboard View
-![Dashboard](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-1.png)
-
-### 🔹 IP Hunter / Result Screenshot
-![Dashboard](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-2.png)
-
-### 🔹 Overview 
-![Dashboard](https://github.com/Yoggys-Graph/SIEM-Dashboard/blob/main/assets/Cybersecurity-Projects-3.png)
