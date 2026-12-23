@@ -1,6 +1,7 @@
 # SOC Alert Triage: Malicious IP Blocklist
 
 **Type:** TryHackMe lab, "A Day in the Life of a Junior Security Analyst", simulated SOC environment
+
 **Skills:** SIEM alert triage, IP reputation analysis, escalation, firewall blocklist management, incident documentation
 
 ## Scenario
